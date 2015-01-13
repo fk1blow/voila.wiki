@@ -2,7 +2,7 @@
 
 `voila.happened` could receive, alongside event name, a 'to' 
 parameter that points to the current session/user.
-`voila.happened(event:Object, about:Object, to:Object)`
+`voila.happened(event:String, about:Object, to:Object)`
 
 ex:
 
